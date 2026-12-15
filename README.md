@@ -25,6 +25,8 @@ node main.js
 
 3. Druk op Enter.
 
+- of open de index html live server
+
 ## Bestanden
 
 - `main.js` = de code van de opdracht
@@ -33,7 +35,6 @@ node main.js
 ## Wat ik heb gebruikt
 
 - JavaScript
-- Node.js om het te runnen
 - Een class met private properties (`#`)
 - Een `for` loop
 "# p2p-learn-forloop" 
